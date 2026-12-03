@@ -27,9 +27,9 @@ export function Footer() {
               className="inline-flex bg-white px-3 py-2"
             >
               <Image
-                src="/brand/logo.png"
+                src="/brand/logo-wordmark.png"
                 alt="Samarth Enterprises"
-                width={409}
+                width={671}
                 height={98}
                 className="h-9 w-auto"
               />

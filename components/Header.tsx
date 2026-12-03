@@ -128,19 +128,19 @@ export function Header() {
           className="absolute inset-x-0 top-0 h-[2px] origin-left bg-brand"
           style={{ scaleX: scrollYProgress }}
         />
-        <div className="shell grid h-[var(--header-height)] grid-cols-[1fr_auto] items-center gap-6 lg:grid-cols-[1fr_auto_1fr]">
+        <div className="shell grid h-[var(--header-height)] grid-cols-[1fr_auto] items-center gap-3 lg:grid-cols-[1fr_auto_1fr] lg:gap-6">
           <a
             href="#home"
             aria-label="Samarth Enterprises — back to top"
             className="relative z-10 shrink-0 justify-self-start"
           >
             <Image
-              src="/brand/logo-transparent.png"
+              src="/brand/logo-wordmark.png"
               alt="Samarth Enterprises"
-              width={409}
+              width={671}
               height={98}
               priority
-              className="h-10 w-auto md:h-11"
+              className="h-[30px] w-auto max-w-none min-[375px]:h-9 md:h-11 lg:h-9 xl:h-11"
             />
           </a>
 
@@ -194,7 +194,7 @@ export function Header() {
               aria-label="Open navigation menu"
               className="group flex h-11 items-center gap-3 rounded-lg border border-line bg-paper/60 px-4 text-[10px] font-bold uppercase tracking-[0.18em] text-charcoal transition-colors hover:border-charcoal lg:hidden"
             >
-              <span className="hidden min-[360px]:inline">Menu</span>
+              <span className="hidden min-[480px]:inline">Menu</span>
               <Menu aria-hidden="true" className="h-5 w-5" strokeWidth={1.6} />
             </button>
           </div>
