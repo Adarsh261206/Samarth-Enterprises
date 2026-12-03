@@ -140,7 +140,7 @@ export function Header() {
               width={409}
               height={98}
               priority
-              className="h-9 w-auto md:h-10"
+              className="h-10 w-auto md:h-11"
             />
           </a>
 
